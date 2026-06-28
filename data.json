@@ -1,0 +1,17 @@
+{
+  "tasks": [],
+  "courses": [
+    {
+      "name": "Art Appreciation",
+      "semester": "SP25",
+      "tasks": [
+        {
+          "title": "Quiz 2 Rule Of Thirds",
+          "deadline": "17-12-2025",
+          "task_type": "Quiz",
+          "priority": "High"
+        }
+      ]
+    }
+  ]
+}
