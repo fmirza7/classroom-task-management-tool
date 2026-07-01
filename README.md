@@ -25,3 +25,6 @@ Created as a learning project to practice Python programming concepts, object-or
 ## Contributors
 - Fatimah Mirza
 - Muhammad Shaheer Rehan
+- Mariam Nisar
+- Noor Fatima
+- Muhammad Qais
